@@ -24,12 +24,12 @@ export const topComponents: ComponentUsage[] = [
 ]
 
 export const projectCoverage: ProjectCoverage[] = [
-  { projectId: 'proj-001', projectName: 'Jira Board Redesign', coverage: 87, totalComponents: 45, adoptedComponents: 39 },
-  { projectId: 'proj-002', projectName: 'Confluence Spaces', coverage: 72, totalComponents: 32, adoptedComponents: 23 },
-  { projectId: 'proj-003', projectName: 'Trello Board', coverage: 91, totalComponents: 28, adoptedComponents: 25 },
-  { projectId: 'proj-004', projectName: 'Bitbucket PR Review', coverage: 78, totalComponents: 52, adoptedComponents: 41 },
-  { projectId: 'proj-005', projectName: 'Statuspage Dashboard', coverage: 95, totalComponents: 38, adoptedComponents: 36 },
-  { projectId: 'proj-006', projectName: 'Opsgenie Alerts', coverage: 88, totalComponents: 18, adoptedComponents: 16 },
+  { projectId: 'proj-001', projectName: 'Tasks Board Redesign', coverage: 87, totalComponents: 45, adoptedComponents: 39 },
+  { projectId: 'proj-002', projectName: 'Wiki Spaces', coverage: 72, totalComponents: 32, adoptedComponents: 23 },
+  { projectId: 'proj-003', projectName: 'Kanban Board', coverage: 91, totalComponents: 28, adoptedComponents: 25 },
+  { projectId: 'proj-004', projectName: 'Code Review Hub', coverage: 78, totalComponents: 52, adoptedComponents: 41 },
+  { projectId: 'proj-005', projectName: 'Status Dashboard', coverage: 95, totalComponents: 38, adoptedComponents: 36 },
+  { projectId: 'proj-006', projectName: 'On-call Alerts', coverage: 88, totalComponents: 18, adoptedComponents: 16 },
   { projectId: 'proj-007', projectName: 'Compass Service Catalog', coverage: 76, totalComponents: 25, adoptedComponents: 19 },
   { projectId: 'proj-008', projectName: 'Atlas Team Directory', coverage: 82, totalComponents: 15, adoptedComponents: 12 }
 ]
@@ -70,13 +70,13 @@ export const alerts: Alert[] = [
   {
     id: 'alert-003',
     type: 'warning',
-    message: 'Confluence Spaces project coverage below 75% threshold',
+    message: 'Wiki Spaces project coverage below 75% threshold',
     date: '2026-01-28'
   },
   {
     id: 'alert-004',
     type: 'success',
-    message: 'Statuspage Dashboard achieved 95% design system coverage',
+    message: 'Status Dashboard achieved 95% design system coverage',
     date: '2026-01-25'
   },
   {
@@ -186,35 +186,35 @@ import type { TeamAdoption, ComponentHealth } from '@/types'
 export const teamAdoption: TeamAdoption[] = [
   {
     teamId: 'team-001',
-    teamName: 'Jira Platform',
+    teamName: 'Tasks Platform',
     coverage: 87,
     componentsUsed: ['btn-001', 'textfield-001', 'select-001', 'modal-001', 'tabs-001'],
     lastActivity: '2026-02-05T10:00:00Z'
   },
   {
     teamId: 'team-002',
-    teamName: 'Confluence Cloud',
+    teamName: 'Wiki Cloud',
     coverage: 94,
     componentsUsed: ['btn-001', 'textfield-001', 'avatar-001', 'tabs-001', 'form-001'],
     lastActivity: '2026-02-06T14:30:00Z'
   },
   {
     teamId: 'team-003',
-    teamName: 'Trello Web',
+    teamName: 'Kanban Web',
     coverage: 72,
     componentsUsed: ['btn-001', 'avatar-001', 'badge-001'],
     lastActivity: '2026-02-02T09:00:00Z'
   },
   {
     teamId: 'team-004',
-    teamName: 'Bitbucket Cloud',
+    teamName: 'Repos Cloud',
     coverage: 78,
     componentsUsed: ['btn-001', 'textfield-001', 'lozenge-001', 'select-001'],
     lastActivity: '2026-01-30T16:00:00Z'
   },
   {
     teamId: 'team-005',
-    teamName: 'Statuspage',
+    teamName: 'Status',
     coverage: 95,
     componentsUsed: ['btn-001', 'textfield-001', 'banner-001', 'modal-001', 'form-001', 'badge-001'],
     lastActivity: '2026-02-07T08:00:00Z'
@@ -284,6 +284,6 @@ export const recentActivity = [
   { type: 'contribution', message: 'PR approved: Lozenge "moved" contrast fix', date: '2026-02-05T10:00:00Z', componentId: 'lozenge-001' },
   { type: 'contribution', message: 'PR submitted: Dark mode elevation tokens', date: '2026-01-30T09:30:00Z', componentId: 'token-001' },
   { type: 'review', message: 'Design review completed for Banner component', date: '2026-02-03T14:00:00Z', componentId: 'banner-001' },
-  { type: 'adoption', message: 'Statuspage team adopted Banner and Badge components', date: '2026-02-07T08:00:00Z' },
+  { type: 'adoption', message: 'Status team adopted Banner and Badge components', date: '2026-02-07T08:00:00Z' },
   { type: 'release', message: 'Typography v3.4.0 released — responsive clamp() sizing', date: '2026-01-14T09:00:00Z', componentId: 'typo-001' }
 ]

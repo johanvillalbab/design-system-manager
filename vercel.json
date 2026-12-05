@@ -1,10 +1,6 @@
 {
   "rewrites": [
     {
-      "source": "/npm-api/(.*)",
-      "destination": "https://api.npmjs.org/$1"
-    },
-    {
       "source": "/(.*)",
       "destination": "/index.html"
     }

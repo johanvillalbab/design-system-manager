@@ -34,8 +34,8 @@ export const mockLifecycles: Record<string, ComponentLifecycle> = {
         startedAt: '2025-08-21T00:00:00Z',
         completedAt: '2025-09-10T00:00:00Z',
         artifacts: [
-          { type: 'code', url: 'https://github.com/ds/components/button', label: 'Source Code' },
-          { type: 'storybook', url: 'https://storybook.ds.com/button', label: 'Storybook' }
+          { type: 'code', url: 'https://example.com/ds/components/button', label: 'Source Code' },
+          { type: 'storybook', url: 'https://storybook.example.com/button', label: 'Storybook' }
         ],
         notes: 'Implemented for Web, iOS, and Android with full token integration'
       },
@@ -47,7 +47,7 @@ export const mockLifecycles: Record<string, ComponentLifecycle> = {
         startedAt: '2025-09-11T00:00:00Z',
         completedAt: '2025-09-15T00:00:00Z',
         artifacts: [
-          { type: 'test', url: 'https://github.com/ds/components/button/tests', label: 'Test Suite' }
+          { type: 'test', url: 'https://example.com/ds/components/button/tests', label: 'Test Suite' }
         ],
         notes: '98% test coverage — a11y audit passed WCAG AA'
       },
@@ -91,7 +91,7 @@ export const mockLifecycles: Record<string, ComponentLifecycle> = {
         assignee: { name: 'Alex Rivera', avatar: 'https://i.pravatar.cc/40?img=1' },
         startedAt: '2025-07-03T00:00:00Z',
         completedAt: '2025-07-28T00:00:00Z',
-        artifacts: [{ type: 'code', url: 'https://github.com/ds/components/textfield', label: 'Source Code' }],
+        artifacts: [{ type: 'code', url: 'https://example.com/ds/components/textfield', label: 'Source Code' }],
         notes: 'Web + iOS implementation complete, Android following next sprint'
       },
       {
@@ -142,8 +142,8 @@ export const mockLifecycles: Record<string, ComponentLifecycle> = {
         startedAt: '2025-10-23T00:00:00Z',
         completedAt: '2025-11-20T00:00:00Z',
         artifacts: [
-          { type: 'code', url: 'https://github.com/ds/components/modal', label: 'Source Code' },
-          { type: 'storybook', url: 'https://storybook.ds.com/modal', label: 'Storybook' }
+          { type: 'code', url: 'https://example.com/ds/components/modal', label: 'Source Code' },
+          { type: 'storybook', url: 'https://storybook.example.com/modal', label: 'Storybook' }
         ],
         notes: 'Implemented with portal rendering and scroll lock'
       },
@@ -154,7 +154,7 @@ export const mockLifecycles: Record<string, ComponentLifecycle> = {
         assignee: { name: 'QA Team', avatar: 'https://i.pravatar.cc/40?img=65' },
         startedAt: '2025-11-21T00:00:00Z',
         completedAt: '2025-11-28T00:00:00Z',
-        artifacts: [{ type: 'test', url: 'https://github.com/ds/components/modal/tests', label: 'Test Suite' }],
+        artifacts: [{ type: 'test', url: 'https://example.com/ds/components/modal/tests', label: 'Test Suite' }],
         notes: 'Focus management and Escape key handling verified across browsers'
       },
       {
@@ -197,7 +197,7 @@ export const mockLifecycles: Record<string, ComponentLifecycle> = {
         assignee: { name: 'Alex Rivera', avatar: 'https://i.pravatar.cc/40?img=1' },
         startedAt: '2025-12-19T00:00:00Z',
         completedAt: '2026-01-15T00:00:00Z',
-        artifacts: [{ type: 'code', url: 'https://github.com/ds/components/banner', label: 'Source Code' }],
+        artifacts: [{ type: 'code', url: 'https://example.com/ds/components/banner', label: 'Source Code' }],
         notes: 'Web implementation complete, mobile pending'
       },
       {
@@ -246,7 +246,7 @@ export const mockLifecycles: Record<string, ComponentLifecycle> = {
         status: 'in_progress',
         assignee: { name: 'Marcus Johnson', avatar: 'https://i.pravatar.cc/40?img=8' },
         startedAt: '2025-12-07T00:00:00Z',
-        artifacts: [{ type: 'code', url: 'https://github.com/ds/components/inline-edit', label: 'Source Code (WIP)' }],
+        artifacts: [{ type: 'code', url: 'https://example.com/ds/components/inline-edit', label: 'Source Code (WIP)' }],
         notes: 'Web implementation 80% complete — custom input composition pending'
       },
       {

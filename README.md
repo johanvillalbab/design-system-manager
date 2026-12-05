@@ -1,114 +1,100 @@
 # Design System Manager
 
-Una herramienta completa para gestionar sistemas de diseño, auditar inconsistencias y rastrear la adopción en equipos de producto.
+**English** · [Español](README.es.md)
 
-## Características
+A front-end prototype of a dashboard for managing a design system: browse components, audit inconsistencies, collect requests and look at adoption. It is built for designers and front-end developers who want a reference interface or a starting point. All data is mock data bundled in the repo, and state is saved in your browser's localStorage. Nothing connects to a real design system or backend.
 
-### 📊 Dashboard de Componentes
-- Grid de componentes con preview, versión y estadísticas de uso
-- Filtros por plataforma (iOS/Android/Web), categoría y estado
-- Color-coding: verde (actualizado), amarillo (necesita update), rojo (deprecated)
-- Búsqueda potente con autocompletado
-- Stats overview: total componentes, coverage %, issues abiertos
+![Dashboard of the Design System Manager with metric cards, filters and component cards](media/01-dashboard.png)
 
-### 🔍 Detalle de Componente
-- Preview interactivo con variantes (default, hover, active, disabled, loading)
-- Controles para ajustar props en tiempo real
-- Documentación estructurada: Usage, Anatomy, Props, Accessibility, Code
-- Snippets de código por plataforma
-- Timeline de versiones
-- Sección de comentarios para feedback del equipo
+---
 
-### 🔬 Auditoría de Inconsistencias
-- Mapa de calor de archivos con inconsistencias detectadas
-- Issues agrupados por severidad (crítico/alto/medio)
-- Sugerencias de fix automático
-- Bulk actions: "Fix all auto-fixable"
-- Progress bar de adopción por proyecto
-- Export de reporte PDF
+## Contents
 
-### 📝 Workflow de Solicitudes
-- Wizard multi-step para nuevas solicitudes
-- Sistema de votación del equipo
-- Status tracking: submitted → under review → in development → ready
-- Sugerencias de componentes similares existentes
+- [What you get](#what-you-get)
+- [A tour](#a-tour)
+- [Quickstart](#quickstart)
+- [Routes](#routes)
+- [What's in this repo](#whats-in-this-repo)
+- [Known limitations](#known-limitations)
+- [Credits and license](#credits-and-license)
 
-### 📈 Analytics de Adopción
-- Gráficas de adoption rate over time
-- Componentes más usados (bar chart)
-- Cobertura por proyecto
-- Uso por plataforma
-- Red de dependencias
-- Alertas configurables
-- Recomendaciones automáticas
+## What you get
 
-## Stack Tecnológico
+- **Component dashboard** (`/dashboard`): grid with version and usage stats, filters by platform, category and status, and the header search, which filters the grid.
+- **Component detail** (`/component/:id`): variant preview with prop controls (variant, size, disabled, loading) on a generic button, docs tabs, per-platform code snippets, version timeline and comments kept in memory.
+- **Audit** (`/audit`): inconsistency list you can filter by severity. "Fix All" marks the auto-fixable issues as resolved and saves that in localStorage.
+- **Requests** (`/requests`): multi-step wizard, voting and status tracking, with similar-component suggestions.
+- **Analytics** (`/analytics`): adoption charts, most-used components, coverage and a dependency view.
+- **Issues, contributions and docs** (`/issues`, `/contributions`, `/docs`): extra mock views.
+- **Chat** (`/`): a rule-based assistant with `/` commands. It does not use an LLM.
 
-- **Framework**: Vue 3 + Vite + TypeScript
-- **Estilos**: Tailwind CSS v4
-- **Routing**: Vue Router 4
-- **Estado**: Pinia
-- **Gráficas**: Chart.js + vue-chartjs
-- **Iconos**: Lucide Vue Next
+## A tour
 
-## Instalación
+### Dashboard
+
+Four metric cards, filters by platform, status and category, and a grid of component cards with version, issues and usage.
+
+### Audit
+
+Severity filters, issue cards with a suggested fix, project coverage bars and a heatmap placeholder.
+
+![Audit page with severity filters, issue cards and project coverage](media/02-audit.png)
+
+## Quickstart
+
+Requires Node.js 20.19+ or 22.12+, the versions Vite 7 supports.
 
 ```bash
-# Instalar dependencias
-npm install
-
-# Iniciar servidor de desarrollo
+npm ci
 npm run dev
-
-# Build para producción
-npm run build
 ```
 
-## Estructura del Proyecto
+Vite prints a local URL (by default `http://localhost:5173`). Other commands:
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Dev server |
+| `npm run build` | Type-check with `vue-tsc` and build to `dist/` |
+| `npm run preview` | Serve the built app |
+
+## Routes
+
+| Route | Description |
+| --- | --- |
+| `/` | Chat |
+| `/dashboard` | Component dashboard |
+| `/component/:id` | Component detail |
+| `/issues` | Issues |
+| `/contributions` | Contributions |
+| `/audit` | Inconsistency audit |
+| `/requests` | Request workflow |
+| `/analytics` | Adoption analytics |
+| `/docs` | Docs |
+
+## What's in this repo
 
 ```
 src/
-├── components/
-│   ├── common/      # StatusBadge, ComponentCard, MetricCard, etc.
-│   ├── layout/      # Sidebar, Header, MainLayout
-│   ├── charts/      # Wrappers de gráficas
-│   └── ui/          # Tabs, Modal, ProgressBar, WizardStepper
-├── data/            # Mock data
-├── pages/           # Vistas principales
-├── router/          # Configuración de rutas
-├── stores/          # Pinia stores
-├── types/           # TypeScript interfaces
-└── style.css        # Estilos globales y tema
+├── components/   # chat, common, layout, charts, ui
+├── data/         # Mock data
+├── pages/        # Main views
+├── router/       # Routes
+├── services/     # localStorage helper
+├── stores/       # Pinia stores
+└── types/        # TypeScript interfaces
 ```
 
-## Rutas
+Stack: Vue 3, Vite, TypeScript, Tailwind CSS v4, Vue Router, Pinia, Chart.js with vue-chartjs and Lucide icons. `vercel.json` rewrites every path to `index.html` for single-page hosting.
 
-| Ruta | Descripción |
-|------|-------------|
-| `/` | Dashboard de componentes |
-| `/component/:id` | Detalle de componente |
-| `/audit` | Auditoría de inconsistencias |
-| `/requests` | Workflow de solicitudes |
-| `/analytics` | Analytics de adopción |
+## Known limitations
 
-## Tema
+- The data is mock data. Analytics, alerts, notifications and the dependency view do not read real usage.
+- On the audit page, "Run Full Audit", "Export PDF" and "Generate Report" only simulate work and produce no file. The file heatmap is a visual placeholder.
+- Prop controls only act on one generic button preview.
+- The links in the mock data point to placeholder domains (`example.com`, `avatar.example`) or to Figma files that do not exist (`figma.com/file/...`).
+- Part of the UI text is in Spanish: the chat, the request wizard and the "Modo Chat" button in the header.
+- Fonts load from Google Fonts, avatars from `i.pravatar.cc` and some images from `placehold.co`, so some assets need internet access.
 
-La aplicación usa un tema oscuro profesional con:
+## Credits and license
 
-- **Primary**: Indigo/Violet (#6366f1)
-- **Success**: Emerald (#10b981)
-- **Warning**: Amber (#f59e0b)
-- **Danger**: Rose (#ef4444)
-- **Tipografía**: Plus Jakarta Sans (headings), DM Sans (body), JetBrains Mono (code)
-
-## Scripts
-
-```bash
-npm run dev      # Servidor de desarrollo
-npm run build    # Build de producción
-npm run preview  # Preview del build
-```
-
-## Licencia
-
-MIT
+By [Sho](https://github.com/johanvillalbab). Released under the [MIT License](LICENSE), which covers the whole repository. Dependencies keep their own licenses.

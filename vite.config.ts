@@ -9,14 +9,5 @@ export default defineConfig({
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url))
     }
-  },
-  server: {
-    proxy: {
-      '/npm-api': {
-        target: 'https://api.npmjs.org',
-        changeOrigin: true,
-        rewrite: (path) => path.replace(/^\/npm-api/, '')
-      }
-    }
   }
 })

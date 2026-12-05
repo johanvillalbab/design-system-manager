@@ -479,8 +479,8 @@ DSButton(
     {
       platform: 'android',
       language: 'kotlin',
-      code: `import com.atlassian.designsystem.button.DSButton
-import com.atlassian.designsystem.button.ButtonAppearance
+      code: `import com.example.designsystem.button.DSButton
+import com.example.designsystem.button.ButtonAppearance
 
 // Primary button
 DSButton(

@@ -126,12 +126,12 @@ async function generateReport() {
           </div>
           <div class="flex gap-2">
             <button
-              v-if="store.autoFixableIssues.length > 0"
+              v-if="store.stats.autoFixable > 0"
               @click="handleFixAll"
               class="flex items-center gap-2 px-4 py-2 bg-accent-500/15 hover:bg-accent-500/25 text-accent-400 font-medium rounded-xl transition-all text-sm border border-accent-500/20"
             >
               <Wand2 class="w-4 h-4" />
-              Fix All ({{ store.autoFixableIssues.length }})
+              Fix All ({{ store.stats.autoFixable }})
             </button>
             <button 
               @click="exportPDF"

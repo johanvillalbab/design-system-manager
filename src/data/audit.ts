@@ -8,7 +8,7 @@ export const mockAuditIssues: AuditIssue[] = [
     title: 'Button not linked to library',
     description: 'A custom button implementation was found using hardcoded styles instead of the Button component from the design system library. The element has different border-radius and padding than the standard.',
     location: {
-      file: 'Jira Board Redesign.fig',
+      file: 'Tasks Board Redesign.fig',
       page: 'Issue Detail',
       frame: 'Action Bar'
     },
@@ -23,7 +23,7 @@ export const mockAuditIssues: AuditIssue[] = [
     title: 'Textfield detached from library',
     description: 'The login form uses a locally styled text input that was detached from the Textfield component. It lacks the standard focus ring and validation states.',
     location: {
-      file: 'Confluence Spaces.fig',
+      file: 'Wiki Spaces.fig',
       page: 'Authentication',
       frame: 'Login Form'
     },
@@ -38,7 +38,7 @@ export const mockAuditIssues: AuditIssue[] = [
     title: 'Select using custom dropdown',
     description: 'A hand-built dropdown menu is being used instead of the Select component. Missing keyboard navigation and screen reader support.',
     location: {
-      file: 'Bitbucket PR Review.fig',
+      file: 'Code Review Hub.fig',
       page: 'Repository Settings',
       frame: 'Branch Permissions'
     },
@@ -53,7 +53,7 @@ export const mockAuditIssues: AuditIssue[] = [
     title: 'Non-token color in primary action',
     description: 'Using #2684FF (custom blue) instead of the brand.bold token for the primary CTA button background. This breaks theming consistency.',
     location: {
-      file: 'Trello Board.fig',
+      file: 'Kanban Board.fig',
       page: 'Board View',
       frame: 'Create Card Modal'
     },
@@ -68,7 +68,7 @@ export const mockAuditIssues: AuditIssue[] = [
     title: 'Typography off-scale at 15px',
     description: 'Body text using 15px font-size which does not exist in the typography scale. Closest tokens are 14px (body small) and 16px (body medium).',
     location: {
-      file: 'Jira Board Redesign.fig',
+      file: 'Tasks Board Redesign.fig',
       page: 'Settings',
       frame: 'Notification Preferences'
     },
@@ -83,7 +83,7 @@ export const mockAuditIssues: AuditIssue[] = [
     title: 'Dropdown Menu still in use',
     description: 'The deprecated Dropdown Menu component (v1.0.0) is being used. It has been replaced by the Popup + Menu composition pattern since v2.0.0.',
     location: {
-      file: 'Confluence Spaces.fig',
+      file: 'Wiki Spaces.fig',
       page: 'Space Settings',
       frame: 'User Permissions Table'
     },
@@ -98,7 +98,7 @@ export const mockAuditIssues: AuditIssue[] = [
     title: 'Border radius mismatch on Avatar',
     description: 'Avatar using 6px border-radius instead of the standard circle (50%) or square (3px) defined in the Avatar component spec.',
     location: {
-      file: 'Trello Board.fig',
+      file: 'Kanban Board.fig',
       page: 'Member Directory',
       frame: 'Team Cards'
     },
@@ -113,7 +113,7 @@ export const mockAuditIssues: AuditIssue[] = [
     title: 'Non-standard 18px gap in form layout',
     description: 'Form fields use 18px vertical gap between items. The spacing scale defines 16px (space.200) and 24px (space.300) as the closest options.',
     location: {
-      file: 'Bitbucket PR Review.fig',
+      file: 'Code Review Hub.fig',
       page: 'Create Repository',
       frame: 'Repository Details Form'
     },
@@ -128,7 +128,7 @@ export const mockAuditIssues: AuditIssue[] = [
     title: 'Layer named "btn_cta" instead of convention',
     description: 'Layer uses non-standard naming "btn_cta" instead of the convention "Button/Primary" with slash-separated component/variant format.',
     location: {
-      file: 'Jira Board Redesign.fig',
+      file: 'Tasks Board Redesign.fig',
       page: 'Sprint Board',
       frame: 'Column Header'
     },
@@ -143,7 +143,7 @@ export const mockAuditIssues: AuditIssue[] = [
     title: 'Auto-layout frame with default name',
     description: 'Frame named "Frame 1247" containing a group of Lozenge status indicators. Unnamed frames reduce design file maintainability.',
     location: {
-      file: 'Confluence Spaces.fig',
+      file: 'Wiki Spaces.fig',
       page: 'Page List',
       frame: 'Status Filters'
     },
@@ -156,35 +156,35 @@ export const mockAuditIssues: AuditIssue[] = [
 export const mockProjects: AuditProject[] = [
   {
     id: 'proj-001',
-    name: 'Jira Board Redesign',
+    name: 'Tasks Board Redesign',
     coverage: 87,
     issues: 3,
     lastAudit: '2026-02-05'
   },
   {
     id: 'proj-002',
-    name: 'Confluence Spaces',
+    name: 'Wiki Spaces',
     coverage: 72,
     issues: 3,
     lastAudit: '2026-02-03'
   },
   {
     id: 'proj-003',
-    name: 'Trello Board',
+    name: 'Kanban Board',
     coverage: 91,
     issues: 2,
     lastAudit: '2026-02-01'
   },
   {
     id: 'proj-004',
-    name: 'Bitbucket PR Review',
+    name: 'Code Review Hub',
     coverage: 78,
     issues: 2,
     lastAudit: '2026-01-28'
   },
   {
     id: 'proj-005',
-    name: 'Statuspage Dashboard',
+    name: 'Status Dashboard',
     coverage: 95,
     issues: 0,
     lastAudit: '2026-01-25'

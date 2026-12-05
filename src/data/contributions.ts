@@ -288,7 +288,7 @@ export const mockContributions: Contribution[] = [
         id: 'review-006',
         author: { name: 'Marcus Johnson', avatar: 'https://i.pravatar.cc/40?img=8' },
         status: 'changes_requested',
-        comment: 'The migration guide is solid, but we need to coordinate the deprecation timeline with the Jira and Confluence teams first. They still have 28 instances of Dropdown Menu in production. Let\'s set a deprecation date of v4.0 instead of immediate.',
+        comment: 'The migration guide is solid, but we need to coordinate the deprecation timeline with the Tasks and Wiki teams first. They still have 28 instances of Dropdown Menu in production. Let\'s set a deprecation date of v4.0 instead of immediate.',
         createdAt: '2026-02-06T14:00:00Z'
       }
     ],
